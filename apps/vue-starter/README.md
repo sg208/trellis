@@ -1,6 +1,6 @@
 # sg-vue3-fancy
 
-A Vue 3 starter template with a small demo app on top. Live at https://sg-vue3-fancy.engg.app
+A Vue 3 starter template with a small demo app on top. Live at https://trellis-vue.engg.app
 
 The demo is **The Minute Book**, a recipe browser. It draws each recipe's prep and cook time as five-minute bars and filters the list by how much time you have. Recipes come from the public [DummyJSON](https://dummyjson.com/docs/recipes) API. It has light and dark themes and follows your system setting.
 
@@ -41,7 +41,7 @@ pnpm format:check  # Prettier
 
 `pnpm build` writes a single-page app to `dist/`.
 
-The site runs as a Cloudflare Worker that serves `dist/` as static assets. `wrangler.jsonc` sets `not_found_handling: single-page-application`, so every route gets `index.html`, and binds the custom domain `sg-vue3-fancy.engg.app`.
+The site runs as a Cloudflare Worker that serves `dist/` as static assets. `wrangler.jsonc` sets `not_found_handling: single-page-application`, so every route gets `index.html`, and binds the custom domain `trellis-vue.engg.app`.
 
 ```bash
 pnpm run deploy

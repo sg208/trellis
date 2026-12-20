@@ -1,0 +1,16 @@
+:root { color-scheme: light; --navy: #1f2b4d; --line: #d9dde8; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1.0625rem/1.6 system-ui, sans-serif; color: var(--navy); background: #fff; }
+main { max-width: 44rem; margin: 0 auto; padding: 4rem 1.25rem; }
+a { color: var(--navy); }
+a:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.eyebrow { margin: 0 0 2rem; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 0 0 1rem; }
+.lead { font-size: 1.25rem; margin: 0 0 2.5rem; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+li { border: 1px solid var(--line); border-radius: 0.5rem; padding: 1.25rem; }
+li > a:first-child { text-decoration: none; display: block; }
+li > a:first-child:hover h2 { text-decoration: underline; }
+h2 { margin: 0 0 0.25rem; font-size: 1.25rem; }
+li p { margin: 0 0 0.75rem; }
+.src { font-size: 0.9375rem; }

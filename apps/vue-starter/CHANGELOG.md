@@ -57,7 +57,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- **Cloudflare Workers hosting**: the demo is live at https://sg-vue3-fancy.engg.app. `wrangler.jsonc` serves the built app with `not_found_handling: single-page-application`, so deep links load the app. `pnpm run deploy` builds and deploys.
+- **Cloudflare Workers hosting**: the demo is live at https://trellis-vue.engg.app. `wrangler.jsonc` serves the built app with `not_found_handling: single-page-application`, so deep links load the app. `pnpm run deploy` builds and deploys.
 
 ### Removed
 

@@ -9,13 +9,13 @@
 - `demo/` — showcase and docs page, built by `vite.demo.config.mts` into `dist-demo/`; imports components from `src/`.
 - `demo/{accessibility,privacy,terms}.html` — legal pages; extra rollup inputs in `vite.demo.config.mts`; each mounts `LegalApp.vue` via `demo/legal.ts`, keyed by `<body data-page>` (`demo/data/legalPages.ts`).
 - `demo/components/SiteFooter.vue` — footer links: GitHub repo (icon), npm package, licence, legal pages.
-- `wrangler.jsonc` — Cloudflare Worker `sg-vue-pkg`, static assets from `dist-demo/`, custom domain `sg-vue-pkg.engg.app`; `workers_dev` and `preview_urls` off.
+- `wrangler.jsonc` — Cloudflare Worker `sg-vue-pkg`, static assets from `dist-demo/`, custom domain `trellis-button.engg.app`; `workers_dev` and `preview_urls` off.
 
 ## Data flow
 
 1. Consumer imports `sg208-button/style.css` once → component styles load.
 2. Consumer imports components from `sg208-button` → ESM (`dist/sg208-button.mjs`) or UMD (`dist/sg208-button.umd.js`).
-3. Showcase: `pnpm run deploy` → `build:demo` → `dist-demo/` → `wrangler deploy` → https://sg-vue-pkg.engg.app.
+3. Showcase: `pnpm run deploy` → `build:demo` → `dist-demo/` → `wrangler deploy` → https://trellis-button.engg.app.
 
 ## Key decisions
 

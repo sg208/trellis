@@ -8,7 +8,7 @@
     "type": "git",
     "url": "git+https://github.com/sg208/sg-vue-pkg.git"
   },
-  "homepage": "https://sg-vue-pkg.engg.app",
+  "homepage": "https://trellis-button.engg.app",
   "bugs": "https://github.com/sg208/sg-vue-pkg/issues",
   "sideEffects": [
     "**/*.css",

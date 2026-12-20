@@ -1,0 +1,8 @@
+{
+  "name": "trellis",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "public", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "trellis.engg.app", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

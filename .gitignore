@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-demo
+.output
+.nuxt
+.wrangler
+.env*
+!.env.example

@@ -2,7 +2,7 @@
 
 Two accessible buttons for Vue 3: `SgButton` for the main action on a screen and `SgButtonText` for the quieter ones. Each renders one native `<button>`, and every colour, size and duration is a CSS custom property you can override.
 
-Try them in the live showcase: **https://sg-vue-pkg.engg.app**
+Try them in the live showcase: **https://trellis-button.engg.app**
 
 ## Installation
 

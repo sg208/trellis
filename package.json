@@ -1,0 +1,8 @@
+{
+  "name": "trellis",
+  "private": true,
+  "scripts": {
+    "deploy:site": "wrangler deploy --config site/wrangler.jsonc",
+    "deploy": "pnpm -C apps/button-library run deploy && pnpm -C apps/nuxt-starter run deploy && pnpm -C apps/vue-starter run deploy && pnpm run deploy:site"
+  }
+}

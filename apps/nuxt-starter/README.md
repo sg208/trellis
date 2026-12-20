@@ -2,7 +2,7 @@
 
 A starter site for Nuxt 4 with landing, blog, pricing, team and legal pages. It began as a Nuxt Bridge template and the name stuck after the move to Nuxt 4.
 
-Live: https://sg-nuxt-bridge.engg.app
+Live: https://trellis-nuxt.engg.app
 
 ## Stack
 
