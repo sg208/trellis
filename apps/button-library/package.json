@@ -6,10 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sg208/sg-vue-pkg.git"
+    "url": "git+https://github.com/sg208/trellis.git",
+    "directory": "apps/button-library"
   },
   "homepage": "https://trellis-button.engg.app",
-  "bugs": "https://github.com/sg208/sg-vue-pkg/issues",
+  "bugs": "https://github.com/sg208/trellis/issues",
   "sideEffects": [
     "**/*.css",
     "./demo/styles/index.ts"
