@@ -1,0 +1,16 @@
+{
+  "name": "sg-nuxt-bridge",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": ".output/public",
+    // Unknown paths answer 404 with 404.html (the SPA shell, which renders
+    // app/pages/[...slug].vue); every real route is prerendered by nuxt generate
+    "not_found_handling": "404-page",
+    // App links use /privacy, not /privacy/: serve privacy/index.html at the
+    // no-slash URL and redirect the slash form to it
+    "html_handling": "drop-trailing-slash",
+  },
+  "routes": [{ "pattern": "sg-nuxt-bridge.engg.app", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+}

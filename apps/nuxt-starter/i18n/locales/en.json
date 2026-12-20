@@ -1,0 +1,199 @@
+{
+  "page_Error": {
+    "page-not-found": "Page not found",
+    "error-occured": "An error occurred",
+    "homepage": "Home page",
+    "lead": "The page you asked for is not here. It may have moved, or the address may be mistyped."
+  },
+  "page_Index": {
+    "Hero-heading": "Start crafting your next great idea",
+    "Hero-subheading": "Landing pages, a blog, pricing and a team page, ready to fill with your own words.",
+    "purchase": "Purchase now",
+    "price-note": "from $5 a month",
+    "learn-more": "Learn more",
+    "features-heading": "What you get",
+    "features-lead": "Six things the template does for you.",
+    "offer-heading-start": "Plans start at",
+    "offer-price": "$5",
+    "offer-heading-end": "a month.",
+    "offer-lead": "Starter, Basic and Plus: three plans for teams of every size."
+  },
+  "page_Features": {
+    "lead": "Six things the template does for you."
+  },
+  "page_Contact": {
+    "lead": "Pick the language you want to read this site in.",
+    "languages": "Languages",
+    "current": "Current language"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "menu": "Toggle menu",
+    "primary-nav": "Main",
+    "footer-nav": "Footer",
+    "social": "Social links",
+    "home": "brands, home page",
+    "legal-nav": "Legal"
+  },
+  "page_Pricing": {
+    "popular": "Most popular",
+    "title": "Pricing",
+    "lead": "Three plans. Pick the one that fits your team, change it later.",
+    "per-month": "/ month",
+    "select": "Select plan"
+  },
+  "page_Team": {
+    "title": "The team",
+    "on-network": "{name} on {network}",
+    "sample": "A sample team of fictional people, to show how this page reads."
+  },
+  "page_Blog": {
+    "featured": "Featured",
+    "by": "by",
+    "read-time": "{minutes} min. read"
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "lead": "Sample quotes from fictional customers, here to show how this section reads. Replace them with real words from real people."
+  },
+  "theme": {
+    "dark": "Dark theme"
+  },
+  "account": {
+    "sign-in": "Sign in",
+    "sign-up": "Sign up"
+  },
+  "footer": {
+    "pages": "Pages",
+    "follow": "Follow",
+    "rights": "SomeCompany, Inc. All rights reserved.",
+    "source": "Source code on GitHub (opens in a new tab)"
+  },
+  "navigation": {
+    "Home": "Home",
+    "Features": "Features",
+    "Blog": "Blog",
+    "Contact": "Contact",
+    "About": "About",
+    "Team": "Team",
+    "Pricing": "Pricing",
+    "Terms": "Terms",
+    "Accessibility": "Accessibility",
+    "Privacy": "Privacy"
+  },
+  "page_Legal": {
+    "updated": "Last updated 1 November 2026"
+  },
+  "page_Accessibility": {
+    "lead": "We aim for this site to meet WCAG 2.2 at level AA. Here is what has been done so far, what we know falls short, and how to tell us about a problem.",
+    "sections": [
+      {
+        "heading": "What we have done",
+        "items": [
+          "Every page sets its language, has a unique title, and uses header, nav, main and footer landmarks.",
+          "A skip link is the first thing you reach with the keyboard. It jumps straight to the main content.",
+          "Links and buttons show a visible focus outline, in both the light and the dark theme.",
+          "The phone menu says whether it is open or closed. Escape closes it and puts focus back on the menu button.",
+          "The theme switch is a real button with a name and a pressed state, and your choice overrides your system setting.",
+          "Page changes are announced to screen readers.",
+          "If your system asks for reduced motion, the page animations are switched off.",
+          "Decorative images have empty alt text, so screen readers skip them."
+        ]
+      },
+      {
+        "heading": "Known problems",
+        "items": [
+          "Some large headings are sized with viewport units, so they may not grow as much as you expect when you zoom in.",
+          "The blog posts, social links and some buttons are placeholders that point nowhere.",
+          "A few labels are written straight into the pages and are not yet translated."
+        ]
+      },
+      {
+        "heading": "How we check",
+        "body": [
+          "Automated unit tests cover the menu, the theme switch, keyboard focus and the footer legal links. There are no browser tests and no outside audit has been done."
+        ]
+      },
+      {
+        "heading": "Report a problem",
+        "body": [
+          "If something on this site gets in your way, open an issue on GitHub. Say which page you were on and what you were trying to do."
+        ],
+        "link": {
+          "to": "https://github.com/sg208/sg-nuxt-bridge/issues",
+          "label": "Open an issue on GitHub"
+        }
+      }
+    ]
+  },
+  "page_Privacy": {
+    "lead": "This site has no accounts, no analytics and no cookies. Here is what your browser does share, and with whom.",
+    "sections": [
+      {
+        "heading": "What the site stores",
+        "body": [
+          "If you use the dark theme switch, your choice is saved in your browser's local storage under the key vueuse-color-scheme. It never leaves your device. Clear your site data to remove it."
+        ]
+      },
+      {
+        "heading": "Hosting",
+        "body": [
+          "Cloudflare serves the site from a Cloudflare Worker. As the host, Cloudflare may process standard request data, such as your IP address and browser user agent, to deliver pages and protect the service."
+        ]
+      },
+      {
+        "heading": "Other services your browser contacts",
+        "body": [
+          "The blog page loads its sample photos from cdn.devdojo.com, so that service sees the same kind of request data when you open the blog. The fonts are bundled with the site and load from the same address as the pages."
+        ]
+      },
+      {
+        "heading": "Questions",
+        "body": [
+          "There is no email address for this project. Ask questions on GitHub."
+        ],
+        "link": {
+          "to": "https://github.com/sg208/sg-nuxt-bridge/issues",
+          "label": "Open an issue on GitHub"
+        }
+      }
+    ]
+  },
+  "page_Terms": {
+    "lead": "This is a demo project that shows how a Nuxt site can be built. It is not a real business and sells nothing.",
+    "sections": [
+      {
+        "heading": "Use of the site",
+        "body": [
+          "The site and its content are provided as is, without any warranty. The companies, prices, people and quotes on it are made up. Do not rely on them for anything."
+        ]
+      },
+      {
+        "heading": "The code",
+        "body": [
+          "The source code is published under the MIT License. You can read the license in the repository."
+        ],
+        "link": {
+          "to": "https://github.com/sg208/sg-nuxt-bridge",
+          "label": "Source code on GitHub"
+        }
+      },
+      {
+        "heading": "Other people's content",
+        "body": [
+          "The sample photos, the demo layouts from Tails by DevDojo and any third-party names belong to their owners."
+        ]
+      },
+      {
+        "heading": "Privacy",
+        "body": [
+          "How the site handles your data is described on the privacy page."
+        ],
+        "link": {
+          "to": "/privacy",
+          "label": "Read the privacy page"
+        }
+      }
+    ]
+  }
+}
